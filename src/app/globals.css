@@ -1,0 +1,445 @@
+:root {
+  --bg: #f4efe4;
+  --paper: rgba(255, 251, 245, 0.88);
+  --paper-strong: #fffaf2;
+  --ink: #182027;
+  --muted: #5f6a72;
+  --line: rgba(24, 32, 39, 0.1);
+  --accent: #ff6a3d;
+  --accent-dark: #c8461c;
+  --accent-soft: rgba(255, 106, 61, 0.14);
+  --shadow: 0 24px 60px rgba(73, 52, 28, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(255, 167, 113, 0.32), transparent 28%),
+    radial-gradient(circle at top right, rgba(48, 160, 148, 0.18), transparent 25%),
+    linear-gradient(180deg, #f8f1e3 0%, #f4efe4 100%);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pageShell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 72px;
+}
+
+.hero {
+  display: grid;
+  gap: 20px;
+  padding: 36px;
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: var(--paper);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.hero h1 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+}
+
+.heroCopy {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.searchCard,
+.panel,
+.profileCard,
+.emptyCard {
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--paper-strong);
+  box-shadow: var(--shadow);
+}
+
+.searchCard {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+}
+
+.fieldLabel {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.fieldRow {
+  display: flex;
+  gap: 12px;
+}
+
+.fieldInput {
+  flex: 1;
+  min-width: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.fieldButton {
+  padding: 16px 22px;
+  border: 0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--accent), #ff8b4f);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recentSearches {
+  display: grid;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.errorBanner {
+  margin: 20px 0 0;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #5f1d17;
+  color: #fff6f3;
+}
+
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.profileCard,
+.panel {
+  padding: 26px;
+}
+
+.profileCard {
+  display: grid;
+  gap: 22px;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+.profileName {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.profileHandle {
+  color: var(--muted);
+}
+
+.bio {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metricGrid div {
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--accent-soft);
+}
+
+.metricGrid span,
+.metaList {
+  color: var(--muted);
+}
+
+.metricGrid strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.6rem;
+}
+
+.metaList {
+  display: grid;
+  gap: 8px;
+  font-size: 0.98rem;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 18px;
+}
+
+.panelHeader h2,
+.panelHeader p {
+  margin: 0;
+}
+
+.panelHeader p {
+  max-width: 24ch;
+  text-align: right;
+  color: var(--muted);
+}
+
+.languageList {
+  display: grid;
+  gap: 14px;
+}
+
+.languageRow {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.languageLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.languageDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+}
+
+.languageMeter {
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(24, 32, 39, 0.08);
+  overflow: hidden;
+}
+
+.languageMeterFill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.languagePercent {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.contributionBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  min-height: 220px;
+}
+
+.barGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.bar {
+  width: 100%;
+  min-width: 28px;
+  border-radius: 18px 18px 6px 6px;
+  background: linear-gradient(180deg, #1d7f6b 0%, #49b39a 100%);
+}
+
+.barGroup strong {
+  font-size: 0.95rem;
+}
+
+.barGroup span {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.repoPanel {
+  grid-column: 1 / -1;
+}
+
+.repoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.repoCard {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(253, 245, 235, 0.88));
+  transition: transform 140ms ease, border-color 140ms ease;
+}
+
+.repoCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 106, 61, 0.35);
+}
+
+.repoTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.repoTop h3,
+.repoCard p {
+  margin: 0;
+}
+
+.repoCard p,
+.repoMeta,
+.repoLink {
+  color: var(--muted);
+}
+
+.repoMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.repoLink {
+  word-break: break-all;
+  font-size: 0.88rem;
+}
+
+.emptyState {
+  margin-top: 24px;
+}
+
+.emptyCard {
+  padding: 24px;
+}
+
+.emptyCard p {
+  margin: 0;
+}
+
+.emptyCard p + p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .portfolioGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .repoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .pageShell {
+    width: min(100% - 20px, 1180px);
+    padding-top: 20px;
+  }
+
+  .hero,
+  .profileCard,
+  .panel,
+  .emptyCard {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .fieldRow {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 3.1rem;
+  }
+
+  .panelHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .panelHeader p {
+    text-align: left;
+  }
+
+  .languageRow {
+    grid-template-columns: 1fr;
+  }
+
+  .metricGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contributionBars {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+}
